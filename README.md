@@ -1,2 +1,3 @@
-# hichemyazbek16-droid.github.io
-Site du jeu Bloupis
+# Bloupis
+
+Site du jeu Bloupis : page d'accueil et politique de confidentialité.
